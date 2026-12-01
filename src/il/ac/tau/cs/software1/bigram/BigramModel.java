@@ -201,7 +201,7 @@ public class BigramModel {
         for (int i = 0; i < num_words; i++)
         {
              line = vocReader.readLine();
-            parts = line.split("[,]");
+            parts = line.split(",", 2);
             mVocabulary[Integer.parseInt(parts[0])] = parts[1]; 
             
         }
